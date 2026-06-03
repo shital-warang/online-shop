@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/online-shop/static/css/main.8320348b.css",
+    "main.js": "/online-shop/static/js/main.738bcf86.js",
+    "static/js/453.977cf479.chunk.js": "/online-shop/static/js/453.977cf479.chunk.js",
+    "index.html": "/online-shop/index.html",
+    "main.8320348b.css.map": "/online-shop/static/css/main.8320348b.css.map",
+    "main.738bcf86.js.map": "/online-shop/static/js/main.738bcf86.js.map",
+    "453.977cf479.chunk.js.map": "/online-shop/static/js/453.977cf479.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8320348b.css",
+    "static/js/main.738bcf86.js"
+  ]
+}
